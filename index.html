@@ -470,6 +470,43 @@ body{
 }
 @media(prefers-reduced-motion:reduce){.petal{display:none!important}}
 
+
+/* Delicate botanical flourishes drifting gently at the page edges */
+.floral-veil{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.floral-veil:before,.floral-veil:after{
+ content:"";position:absolute;top:18%;width:clamp(54px,11vw,112px);height:64vh;
+ background-repeat:no-repeat;background-position:center;background-size:contain;
+ opacity:.19;transform-origin:center;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 520'%3E%3Cg fill='none' stroke='%23a88a55' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M18 500C70 400 28 310 75 220S70 85 98 18'/%3E%3Cpath d='M45 420C5 415 4 380 12 361c28 3 43 24 33 59Zm15-88c-38-9-39-42-27-61 28 11 40 33 27 61Zm11-100c-35-15-30-47-13-63 25 15 31 39 13 63Zm10-93c-27-19-17-48 2-59 19 18 21 41-2 59Zm-8 211c36-20 31-50 13-65-26 18-29 42-13 65Zm10-103c34-22 25-51 6-64-23 20-23 44-6 64Zm10-91c29-22 18-47-2-57-18 20-17 41 2 57Z'/%3E%3C/g%3E%3Cg fill='%23c5a66a' opacity='.45'%3E%3Ccircle cx='98' cy='18' r='4'/%3E%3Ccircle cx='45' cy='420' r='3'/%3E%3C/g%3E%3C/svg%3E");
+ animation:botanicalSway(13s ease-in-out infinite alternate;
+}
+.floral-veil:before{left:1.5%;animation-delay:-4s}
+.floral-veil:after{right:1.5%;transform:scaleX(-1);animation-delay:-8s}
+@keyframes botanicalSway{from{translate:0 -7px;rotate:-1.5deg;opacity:.12}to{translate:0 9px;rotate:1.5deg;opacity:.23}}
+main{z-index:1}
+.names{
+ text-shadow:0 1px 0 rgba(255,255,255,.98),0 2px 1px rgba(89,65,25,.34),0 4px 5px rgba(89,65,25,.23),0 8px 13px rgba(89,65,25,.12)!important;
+ filter:drop-shadow(0 2px 2px rgba(105,75,24,.16))!important;
+}
+.btn{
+ background:#53604c!important;
+ border-color:#53604c!important;
+ color:#fffdf7!important;
+ box-shadow:0 3px 9px rgba(53,65,48,.14);
+}
+.btn:hover{
+ background:#fffdf7!important;
+ border-color:#53604c!important;
+ color:#53604c!important;
+}
+@media(max-width:600px){
+ .floral-veil:before,.floral-veil:after{width:48px;opacity:.12;height:48vh;top:25%}
+ .floral-veil:before{left:0}
+ .floral-veil:after{right:0}
+ .names{filter:drop-shadow(0 2px 2px rgba(105,75,24,.14))!important}
+}
+@media(prefers-reduced-motion:reduce){.floral-veil:before,.floral-veil:after{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -481,6 +518,7 @@ body{
     <div class="opening-copy"><button id="openButton" type="button">Open your invitation</button><div class="hint">A day to remember · 19 March 2027</div></div>
   </div>
 </div>
+<div class="floral-veil" aria-hidden="true"></div>
 <main>
   <div class="arabic reveal" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
   <div class="kicker reveal">Together with their families</div>
