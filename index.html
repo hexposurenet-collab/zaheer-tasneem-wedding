@@ -311,6 +311,34 @@ body{color:#76521a!important}
  .amp{font-size:42px!important}
 }
 
+
+/* High-contrast metallic gold foil names with restrained dimensional shadow */
+.names{
+ color:#80530f!important;
+ background:linear-gradient(112deg,
+  #70460c 0%,
+  #a87519 13%,
+  #f0d88c 27%,
+  #9a6815 39%,
+  #f7e7ad 51%,
+  #b48327 63%,
+  #f1d486 76%,
+  #87570f 90%,
+  #d1aa55 100%)!important;
+ background-size:180% 100%!important;
+ -webkit-background-clip:text!important;
+ background-clip:text!important;
+ -webkit-text-fill-color:transparent!important;
+ color:transparent!important;
+ text-shadow:0 1px 0 rgba(255,255,255,.95),
+  0 2px 1px rgba(91,59,12,.34),
+  0 4px 7px rgba(91,59,12,.16)!important;
+ filter:drop-shadow(0 1px 1px rgba(105,75,24,.18));
+}
+@media(max-width:600px){
+ .names{ text-shadow:0 1px 0 rgba(255,255,255,.95),0 2px 1px rgba(91,59,12,.32),0 3px 5px rgba(91,59,12,.15)!important}
+}
+
 </style>
 </head>
 <body>
