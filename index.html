@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f1e7">
+<title>Zaheer & Tasneem | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Italianno&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f8f4ec;--ink:#39352f;--gold:#ad9160;--muted:#756d60;--line:#d8c8aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Montserrat, sans-serif;font-weight:300;letter-spacing:.08em}
+body:before{content:"";position:fixed;inset:12px;border:1px solid var(--line);pointer-events:none;z-index:5}
+main{max-width:760px;margin:auto;padding:54px 28px 70px;text-align:center}
+.ornament{color:var(--gold);font-size:24px;letter-spacing:.35em;margin:8px 0 28px}
+.arabic{font-family:serif;font-size:30px;letter-spacing:0;color:#9c8052;margin:6px 0 28px}
+.kicker{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.names{font-family:"Cormorant Garamond",serif;font-weight:300;font-size:clamp(62px,11vw,94px);line-height:.9;margin:28px 0 14px;letter-spacing:.015em}
+.amp{font-family:Italianno,cursive;color:var(--gold);font-size:54px;line-height:1;margin:7px 0}
+.parents{font-family:"Cormorant Garamond",serif;font-size:19px;line-height:1.6;letter-spacing:.035em;color:#625b50}
+.invite{font-family:"Cormorant Garamond",serif;font-size:23px;line-height:1.5;margin:34px auto 26px;max-width:520px}
+.rule{width:72px;height:1px;background:var(--gold);margin:30px auto}
+.date{font-family:"Cormorant Garamond",serif;font-size:34px;letter-spacing:.06em;margin:8px 0}
+.time{font-size:12px;letter-spacing:.2em;color:var(--muted)}
+.venue{font-family:"Cormorant Garamond",serif;font-size:27px;margin:25px 0 5px}
+.address{font-size:11px;line-height:2;letter-spacing:.16em;color:var(--muted)}
+.map{display:inline-block;margin:18px 0 8px;color:#8d7144;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.count-label{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:34px}
+.countdown{display:flex;justify-content:center;gap:clamp(16px,5vw,38px);margin:17px 0 34px}
+.countdown div{min-width:54px}.countdown strong{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:400;color:#806a48}.countdown span{font-size:8px;letter-spacing:.16em;color:var(--muted)}
+.rsvp-title{font-family:"Cormorant Garamond",serif;font-size:25px;margin:28px 0 7px}
+.rsvp-note{font-size:10px;letter-spacing:.12em;color:var(--muted);line-height:1.8}
+.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:23px 0}
+.btn{display:inline-block;text-decoration:none;background:#8e7958;color:#fffaf1;padding:14px 20px;font-size:9px;letter-spacing:.15em;text-transform:uppercase;transition:.25s;border:1px solid #8e7958}
+.btn:hover{background:transparent;color:#786344}
+.footer{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#8d7958;margin-top:38px}
+@media(max-width:480px){main{padding:48px 22px 58px}.parents{font-size:17px}.invite{font-size:21px}.date{font-size:30px}.btn{width:100%;max-width:280px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="ornament">✧ &nbsp; ❦ &nbsp; ✧</div>
+  <div class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <div class="kicker">Together with their families</div>
+  <h1 class="names">Zaheer</h1>
+  <div class="parents">Son of Hafiz and Fazila Isat</div>
+  <div class="amp">&amp;</div>
+  <h2 class="names">Tasneem</h2>
+  <div class="parents">Daughter of AbdelJellil and<br>marhooma Kmerakhter (Bibi) née Edros ouldammar</div>
+  <p class="invite">cordially invite you to celebrate<br>their wedding</p>
+  <div class="rule"></div>
+  <div class="kicker">Friday</div>
+  <div class="date">19 March 2027</div>
+  <div class="time">17:00 – 18:00</div>
+  <div class="venue">Tuscany Gardens</div>
+  <div class="address">2 Jane Avenue<br>Rylands, Cape Town</div>
+  <a class="map" href="https://www.google.com/maps/search/?api=1&query=Tuscany+Gardens%2C+2+Jane+Avenue%2C+Rylands%2C+Cape+Town" target="_blank" rel="noopener">View venue on map ↗</a>
+  <div class="rule"></div>
+  <div class="count-label">Counting down to our special day</div>
+  <div class="countdown" id="countdown">
+    <div><strong id="days">—</strong><span>DAYS</span></div>
+    <div><strong id="hours">—</strong><span>HOURS</span></div>
+    <div><strong id="minutes">—</strong><span>MINUTES</span></div>
+    <div><strong id="seconds">—</strong><span>SECONDS</span></div>
+  </div>
+  <div class="rsvp-title">Kindly RSVP</div>
+  <div class="rsvp-note">Please respond by 10 February 2027</div>
+  <div class="buttons">
+    <a class="btn" href="https://wa.me/27828466053?text=Assalamu%20alaikum%2C%20I%20would%20like%20to%20RSVP%20for%20Zaheer%20%26%20Tasneem%E2%80%99s%20wedding." target="_blank" rel="noopener">RSVP · Isat Family</a>
+    <a class="btn" href="https://wa.me/27823567959?text=Assalamu%20alaikum%2C%20I%20would%20like%20to%20RSVP%20for%20Zaheer%20%26%20Tasneem%E2%80%99s%20wedding." target="_blank" rel="noopener">RSVP · Edros / Ouldammar Family</a>
+  </div>
+  <div class="footer">With love and gratitude</div>
+  <div class="ornament" style="margin-top:28px">✧ &nbsp; ❦ &nbsp; ✧</div>
+</main>
+<script>
+const target = new Date("2027-03-19T17:00:00+02:00").getTime();
+function tick(){
+ const diff=Math.max(0,target-Date.now());
+ const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
+ Object.entries(vals).forEach(([id,v])=>document.getElementById(id).textContent=String(v).padStart(2,"0"));
+}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
