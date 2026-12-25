@@ -69,6 +69,58 @@ body.opened .reveal:nth-child(1){transition-delay:.1s}body.opened .reveal:nth-ch
 .btn{position:relative;overflow:hidden}.btn:before{content:"";position:absolute;top:-60%;left:-35%;width:20%;height:220%;background:#ffffff55;transform:rotate(25deg);transition:left .6s}.btn:hover:before{left:130%}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:480px){main{padding:48px 22px 58px}.parents{font-size:17px}.invite{font-size:21px}.date{font-size:30px}.btn{width:100%;max-width:280px}}
+
+/* White embossed floral stationery + gold-foil typography */
+:root{--paper:#fff;--ink:#171717;--gold:#b08a45;--muted:#171717;--line:#d8c9a7}
+body{
+ color:#171717;
+ background-color:#fff;
+ background-image:
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23e9e5df' stroke-width='1.15' opacity='.78'%3E%3Cpath d='M110 22c-10 12-10 22 0 31 10-9 10-19 0-31Zm0 62c-10-12-10-22 0-31 10 9 10 19 0 31ZM79 53c12-10 22-10 31 0-9 10-19 10-31 0Zm62 0c-12-10-22-10-31 0 9 10 19 10 31 0Z'/%3E%3Ccircle cx='110' cy='53' r='7'/%3E%3Cpath d='M22 164c20-24 38-24 55 0-17 24-35 24-55 0Zm121 0c20-24 38-24 55 0-17 24-35 24-55 0ZM50 136c8 10 8 20 0 30m120-30c-8 10-8 20 0 30M110 137c-8 9-8 17 0 25 8-8 8-16 0-25Z'/%3E%3C/g%3E%3C/svg%3E"),
+   radial-gradient(ellipse at 50% 50%,#fff 0%,#fdfcfb 100%);
+ background-size:220px 220px,cover;
+}
+body:before{border-color:#d7c7a5}
+body:after{opacity:.08;background-image:radial-gradient(#b99a68 .55px,transparent .55px)}
+/* Foil effect catches the light without reducing legibility */
+.names,.date,.venue,.rsvp-title,.invite,.amp{
+ color:#b08a45;
+ background:linear-gradient(115deg,#8e6b2e 0%,#d7bd7b 20%,#9b742f 38%,#f0dfa8 52%,#a77e36 68%,#e0c887 82%,#8e6b2e 100%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ text-shadow:0 1px 0 rgba(255,255,255,.65);
+}
+.names{font-weight:400;letter-spacing:.025em}
+.parents,.kicker,.time,.address,.rsvp-note,.count-label,.opening-copy,.opening-copy .hint{color:#171717}
+.arabic{color:#a8874c}
+.countdown strong{color:#a27c3d}
+.map{color:#8e6b2e;border-color:#d8c9a7}
+.rule{background:linear-gradient(90deg,transparent,#b99a60,transparent)}
+#opening{background:radial-gradient(ellipse at center,#fff 0%,#faf9f7 72%,#f0eeeb 100%)}
+.opening-glow{background:radial-gradient(circle,rgba(255,255,255,.98),rgba(224,214,196,.16) 65%,transparent 70%)}
+.envelope{background:linear-gradient(145deg,#fff,#f3f1ed);border:1px solid #e4ded4;box-shadow:0 22px 55px #4c40301c}
+.envelope:before{background:linear-gradient(145deg,transparent 49.5%,#e7e2da 50%,transparent 50.5%),linear-gradient(35deg,transparent 49.5%,#faf9f7 50%,transparent 50.5%)}
+.envelope:after{background:linear-gradient(35deg,transparent 49%,#eeeae4 50%,transparent 51%)}
+.flap{background:linear-gradient(145deg,#fff,#f2f0ec);border-top:1px solid #e5dfd5}
+.letter{background:linear-gradient(145deg,#fff,#fdfcf9);border:1px solid #e7e1d8;box-shadow:0 8px 25px #5c4b3210}
+.letter .mini{color:#171717}
+.letter .monogram{background:linear-gradient(110deg,#92702f,#e2cc91,#a47e3a,#f1e2b8,#92702f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.seal{
+ width:68px;height:68px;top:98px;border:1px solid #8e633e;
+ background:
+  radial-gradient(circle at 32% 27%,#e8c9a1 0%,#bd8358 22%,#8d4f3d 58%,#6f382f 100%);
+ color:#f3dfbd;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:25px;letter-spacing:-.07em;
+ text-shadow:0 1px 1px #4c241d,0 -1px 0 #f2cba2;
+ box-shadow:inset 0 2px 4px #f7d9b055,inset 0 -5px 8px #542b2b66,0 4px 12px #39251e44;
+}
+.seal:before{content:"";position:absolute;inset:5px;border:1px solid #e6c49a88;border-radius:50%;box-shadow:inset 0 0 0 2px #6f392f44;pointer-events:none}
+.seal:after{content:"";position:absolute;inset:11px;border:1px dashed #e9c99d66;border-radius:50%;pointer-events:none}
+.seal span{font-size:17px!important;vertical-align:2px}
+#openButton{color:#171717}
+#openButton:after{background:#b99a60}
+.btn{background:linear-gradient(110deg,#8f6b31,#c3a66b,#8f6b31);border-color:#a7864c;color:#fff}
+.btn:hover{background:#fff;color:#8e6b2e}
+.footer{color:#8e6b2e}
+
 </style>
 </head>
 <body>
