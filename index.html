@@ -451,6 +451,25 @@ body{
     linear-gradient(145deg,#fffefa,#f7f2e7)!important;
 }
 
+
+/* Romantic petal animation: understated, weightless movement in antique gold */
+.ornament{display:none!important}
+.petal{
+ display:block!important;position:fixed;top:-30px;z-index:3;pointer-events:none;
+ border-radius:100% 0 100% 0;
+ background:linear-gradient(135deg,#f4e8c9 0%,#c5a66a 58%,#a9823e 100%);
+ box-shadow:0 1px 3px rgba(116,83,30,.12);
+ transform:rotate(35deg);
+ animation:fall linear forwards;
+}
+@keyframes fall{
+  0%{transform:translate3d(0,-4vh,0) rotate(0deg);opacity:0}
+  12%{opacity:.5}
+  55%{transform:translate3d(calc(var(--drift)*.45),52vh,0) rotate(220deg)}
+  100%{transform:translate3d(var(--drift),110vh,0) rotate(520deg);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){.petal{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -463,7 +482,6 @@ body{
   </div>
 </div>
 <main>
-  <div class="ornament">✧ &nbsp; ❦ &nbsp; ✧</div>
   <div class="arabic reveal" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
   <div class="kicker reveal">Together with their families</div>
   <h1 class="names reveal">Zaheer</h1>
@@ -494,7 +512,6 @@ body{
     <a class="btn" href="https://wa.me/27823567959?text=Assalamu%20alaikum%2C%20I%20would%20like%20to%20RSVP%20for%20Zaheer%20%26%20Tasneem%E2%80%99s%20wedding." target="_blank" rel="noopener">RSVP · Edros / Ouldammar Family</a>
   </div>
   <div class="footer">With love and gratitude</div>
-  <div class="ornament" style="margin-top:28px">✧ &nbsp; ❦ &nbsp; ✧</div>
 </main>
 <script>
 const target = new Date("2027-03-19T17:00:00+02:00").getTime();
@@ -513,14 +530,22 @@ openButton.addEventListener('click',()=>{
   startPetals();
 });
 function startPetals(){
-  const symbols=['✧','❀','✦'];
-  for(let i=0;i<22;i++){
+  // A gentle shower of translucent ivory-and-gold rose petals after the envelope opens.
+  for(let i=0;i<26;i++){
     window.setTimeout(()=>{
-      const el=document.createElement('span');el.className='petal';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
-      el.style.left=(Math.random()*100)+'vw';el.style.setProperty('--drift',((Math.random()-.5)*180)+'px');
-      el.style.animationDuration=(7+Math.random()*7)+'s';el.style.fontSize=(10+Math.random()*10)+'px';
-      document.body.appendChild(el);el.addEventListener('animationend',()=>el.remove());
-    },i*260);
+      const el=document.createElement('span');
+      el.className='petal';
+      el.style.left=(Math.random()*100)+'vw';
+      el.style.setProperty('--drift',((Math.random()-.5)*220)+'px');
+      el.style.animationDuration=(8+Math.random()*8)+'s';
+      el.style.animationDelay=(Math.random()*.8)+'s';
+      const size=7+Math.random()*8;
+      el.style.width=size+'px';
+      el.style.height=(size*1.55)+'px';
+      el.style.opacity=(.25+Math.random()*.35).toString();
+      document.body.appendChild(el);
+      el.addEventListener('animationend',()=>el.remove());
+    },i*220);
   }
 }
 </script>
