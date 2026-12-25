@@ -558,6 +558,62 @@ main{z-index:1}
   .map{width:min(100%,280px);padding:14px 18px!important}
 }
 
+
+
+/* Opening envelope finishing: delicate gold botanical corner flourishes */
+.envelope-wrap:before,.envelope-wrap:after{
+  content:"";
+  position:absolute;
+  z-index:8;
+  top:54px;
+  width:92px;
+  height:150px;
+  pointer-events:none;
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:contain;
+  opacity:.9;
+  filter:drop-shadow(0 1px 1px rgba(119,87,37,.12));
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 170'%3E%3Cg fill='none' stroke='%23ad8a4d' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M8 160C25 124 22 92 47 62S70 25 82 8'/%3E%3Cpath d='M23 128C4 119 4 101 12 91c17 7 21 20 11 37Zm12-31C16 86 21 68 34 61c13 12 13 25 1 36Zm17-30C35 52 43 37 57 35c9 15 5 26-5 32Zm13-27C52 25 60 12 75 12c5 13-1 23-10 28Zm-34 74c19-12 18-28 8-37-14 12-15 25-8 37Zm18-31c17-14 13-28 2-35-12 13-11 25-2 35Z'/%3E%3C/g%3E%3Ccircle cx='82' cy='8' r='3' fill='%23c5a66a'/%3E%3C/svg%3E");
+}
+.envelope-wrap:before{left:-42px;transform:rotate(-10deg)}
+.envelope-wrap:after{right:-42px;transform:scaleX(-1) rotate(-10deg)}
+#openButton{
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  min-width:205px;
+  min-height:50px;
+  padding:13px 22px!important;
+  border:1px solid #b18a45!important;
+  border-radius:3px;
+  background:linear-gradient(145deg,rgba(255,254,249,.98),rgba(244,237,222,.96))!important;
+  color:#765a2e!important;
+  font:500 11px Montserrat,sans-serif!important;
+  font-style:normal!important;
+  letter-spacing:.17em!important;
+  text-transform:uppercase;
+  box-shadow:0 4px 13px rgba(105,77,35,.16),inset 0 1px 0 rgba(255,255,255,.95);
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease;
+}
+#openButton:after{content:"";display:none!important}
+#openButton:hover,#openButton:focus-visible{
+  transform:translateY(-2px);
+  background:#fff!important;
+  box-shadow:0 7px 18px rgba(105,77,35,.22),inset 0 1px 0 #fff;
+  outline:2px solid rgba(177,138,69,.28);
+  outline-offset:3px;
+}
+#openButton:active{transform:translateY(0)}
+@media(max-width:480px){
+  .envelope-wrap:before,.envelope-wrap:after{width:70px;height:122px;top:67px}
+  .envelope-wrap:before{left:-27px}
+  .envelope-wrap:after{right:-27px}
+}
+@media(prefers-reduced-motion:reduce){
+  #openButton{transition:none!important}
+}
+
 </style>
 </head>
 <body>
@@ -566,7 +622,7 @@ main{z-index:1}
   <div class="envelope-wrap">
     <div class="letter"><div class="mini">THE WEDDING OF</div><div class="monogram">Z &amp; T</div><div class="mini">19 · 03 · 2027</div></div>
     <div class="envelope"></div><div class="flap"></div>
-    <div class="opening-copy"><button id="openButton" type="button">Open your invitation</button><div class="hint">A day to remember · 19 March 2027</div></div>
+    <div class="opening-copy"><button id="openButton" type="button">Open your invite</button><div class="hint">A day to remember · 19 March 2027</div></div>
   </div>
 </div>
 <div class="floral-veil" aria-hidden="true"></div>
@@ -577,8 +633,8 @@ main{z-index:1}
   <div class="parents reveal">Son of Hafiz and Fazila Isat</div>
   <div class="amp reveal">&amp;</div>
   <h2 class="names reveal">Tasneem</h2>
-  <div class="parents reveal">Daughter of AbdelJellil and<br>marhooma Kmerakhter (Bibi) née Edros ouldammar</div>
-  <p class="invite reveal">Cordially invite you to their wedding</p>
+  <div class="parents reveal">Daughter of AbdelJellil and<br>marhooma Kmerakhter (Bibi) née Edros Ouldammar</div>
+  <p class="invite reveal">cordially invite you to their wedding</p>
   <div class="rule"></div>
   <div class="kicker">Friday</div>
   <div class="date">19 March 2027</div>
