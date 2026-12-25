@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="gold" x1="0" x2="1"><stop stop-color="#8d6728"/><stop offset=".35" stop-color="#d8bd7c"/><stop offset=".62" stop-color="#a77b32"/><stop offset="1" stop-color="#e4cf9a"/></linearGradient></defs>
+<rect width="1200" height="630" fill="#fffdf9"/>
+<rect x="34" y="28" width="1132" height="574" rx="2" fill="none" stroke="#b18a45" stroke-width="2"/>
+<rect x="45" y="39" width="1110" height="552" fill="none" stroke="#e4d5b5" stroke-width="1"/>
+<path d="M500 115 Q600 55 700 115 M525 115 Q600 80 675 115" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<text x="600" y="92" text-anchor="middle" fill="#a77b32" font-family="Georgia,serif" font-size="22" letter-spacing="5">TOGETHER WITH THEIR FAMILIES</text>
+<text x="600" y="245" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-style="italic" font-size="116">Zaheer</text>
+<text x="600" y="302" text-anchor="middle" fill="#a77b32" font-family="Georgia,serif" font-style="italic" font-size="48">&amp;</text>
+<text x="600" y="415" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-style="italic" font-size="116">Tasneem</text>
+<path d="M330 454 H870" stroke="url(#gold)" stroke-width="2"/>
+<text x="600" y="505" text-anchor="middle" fill="#a77b32" font-family="Georgia,serif" font-size="30" letter-spacing="4">19 MARCH 2027</text>
+<text x="600" y="548" text-anchor="middle" fill="#27231e" font-family="Georgia,serif" font-size="23" letter-spacing="2">TUSCANY GARDENS · CAPE TOWN</text>
+</svg>
