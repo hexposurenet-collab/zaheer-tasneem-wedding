@@ -339,6 +339,50 @@ body{color:#76521a!important}
  .names{ text-shadow:0 1px 0 rgba(255,255,255,.95),0 2px 1px rgba(91,59,12,.32),0 3px 5px rgba(91,59,12,.15)!important}
 }
 
+
+/* Final polish: readable monogram, coordinated gold names, and subtle cotton-paper texture */
+.letter .monogram{
+  font-family:"Cormorant Garamond",serif!important;
+  font-size:48px!important;
+  font-weight:600!important;
+  letter-spacing:.075em!important;
+  line-height:1.1!important;
+  background:linear-gradient(105deg,#765016 0%,#b18a3e 22%,#e5cf91 38%,#94671d 53%,#d9bd78 70%,#80591c 100%)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.95),0 1px 2px rgba(91,59,12,.22)!important;
+}
+.letter .mini{
+  font-family:Montserrat,sans-serif!important;
+  font-size:10px!important;
+  font-weight:500!important;
+  letter-spacing:.2em!important;
+  color:#665438!important;
+}
+/* Fine, low-contrast fibres give the ivory stock a tactile paper finish */
+body{
+  background-color:#fbfaf6!important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)' opacity='.13'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(7deg,rgba(155,128,83,.018) 0px,rgba(155,128,83,.018) 1px,transparent 1px,transparent 5px),
+    linear-gradient(135deg,#fffefa 0%,#faf8f2 48%,#fffefa 100%)!important;
+  background-size:320px 320px,auto,cover!important;
+}
+#opening{
+  background-color:#fbfaf6!important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.12'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at center,#fffefa 0%,#f8f5ed 100%)!important;
+  background-size:320px 320px,cover!important;
+}
+.letter{
+  background-color:#fffefa!important;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(151,125,83,.025) 0px,rgba(151,125,83,.025) 1px,transparent 1px,transparent 4px),
+    linear-gradient(145deg,#fffefa,#f9f6ee)!important;
+}
+
 </style>
 </head>
 <body>
