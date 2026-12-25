@@ -20,7 +20,7 @@
 <title>Zaheer & Tasneem | Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Italianno&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Noto+Naskh+Arabic:wght@400;500&family=Italianno&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f8f4ec;--ink:#39352f;--gold:#ad9160;--muted:#756d60;--line:#d8c8aa}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -252,6 +252,63 @@ body{color:#76521a!important}
 .btn:hover{background:#fff!important;color:#805817!important}
 @media(max-width:480px){
  .invite{font-size:clamp(11px,3.25vw,15px)!important;letter-spacing:0!important;white-space:nowrap!important}
+}
+
+
+/* Final palette and hierarchy: prominent names, refined Arabic, complementary supporting ink */
+.arabic{
+ font-family:"Noto Naskh Arabic",serif!important;
+ font-size:clamp(21px,3.4vw,26px)!important;
+ font-weight:400!important;
+ line-height:1.8!important;
+ letter-spacing:0!important;
+ color:#8a7045!important;
+ margin:0 auto 22px!important;
+ text-shadow:none!important;
+}
+.names{
+ font-family:"Great Vibes","Italianno",cursive!important;
+ font-size:clamp(88px,14vw,124px)!important;
+ font-weight:400!important;
+ line-height:1.02!important;
+ letter-spacing:0!important;
+ color:#936514!important;
+ background:linear-gradient(100deg,#765016 0%,#a77b27 28%,#d0ad60 48%,#9a6c1c 68%,#79531b 100%)!important;
+ -webkit-background-clip:text!important;
+ background-clip:text!important;
+ -webkit-text-fill-color:transparent!important;
+ text-shadow:0 1px 0 rgba(255,255,255,.9),0 2px 5px rgba(102,72,23,.12)!important;
+ margin:12px 0 4px!important;
+ animation:none!important;
+}
+.amp{
+ color:#a98b55!important;
+ -webkit-text-fill-color:#a98b55!important;
+ font-size:48px!important;
+ margin:2px 0!important;
+}
+.kicker,.parents,.invite,.rsvp-note,.count-label,.time,.address,.opening-copy,.opening-copy .hint,.letter .mini{
+ color:#514b40!important;
+ -webkit-text-fill-color:#514b40!important;
+}
+.date,.venue,.rsvp-title,.countdown strong{
+ color:#53604c!important;
+ -webkit-text-fill-color:#53604c!important;
+ background:none!important;
+ font-weight:600!important;
+ text-shadow:none!important;
+}
+.time{font-weight:500!important}
+.map{color:#80643a!important;border-color:#c8b58c!important}
+.footer{color:#8a7045!important}
+.rule{background:linear-gradient(90deg,transparent,#b99a60 18%,#b99a60 82%,transparent)!important}
+.ornament{color:#b08a45!important}
+.btn{background:#80643a!important;border-color:#80643a!important;color:#fff!important}
+.btn:hover{background:transparent!important;color:#80643a!important}
+@media(max-width:600px){
+ .names{font-size:clamp(76px,19vw,98px)!important}
+ .arabic{font-size:21px!important;margin-bottom:18px!important}
+ .amp{font-size:42px!important}
 }
 
 </style>
