@@ -7,7 +7,7 @@
 <title>Zaheer & Tasneem | Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Italianno&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Italianno&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f8f4ec;--ink:#39352f;--gold:#ad9160;--muted:#756d60;--line:#d8c8aa}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -121,6 +121,43 @@ body:after{opacity:.08;background-image:radial-gradient(#b99a68 .55px,transparen
 .btn:hover{background:#fff;color:#8e6b2e}
 .footer{color:#8e6b2e}
 
+
+/* Gold-foil invitation design */
+:root{--paper:#fff;--ink:#171717;--gold:#a77b27;--muted:#171717;--line:#b99550}
+body{background:#fff;color:#171717;letter-spacing:.045em;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23e5e1da' stroke-width='1.5' opacity='.9'%3E%3Cpath d='M130 8c-20 17-22 35 0 49 22-14 20-32 0-49Zm0 98c-20-17-22-35 0-49 22 14 20 32 0 49ZM81 57c17-20 35-22 49 0-14 22-32 20-49 0Zm98 0c-17-20-35-22-49 0 14 22 32 20 49 0Z'/%3E%3Ccircle cx='130' cy='57' r='10'/%3E%3Cpath d='M18 190c24-33 48-33 72 0-24 33-48 33-72 0Zm152 0c24-33 48-33 72 0-24 33-48 33-72 0ZM44 153c13 14 13 28 0 42m172-42c-13 14-13 28 0 42M130 145c-17 16-17 31 0 46 17-15 17-30 0-46Z'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(#fff,#fdfcfb);background-size:260px 260px,cover}
+body:before{inset:12px;border:3px double #b18a3e;outline:1px solid #d9c28f;outline-offset:-8px}
+body:after{opacity:.10}
+main{max-width:900px;padding:56px 46px 62px;min-height:100vh}
+main:before{content:"";position:absolute;inset:32px 24px;border:1px solid #b18a3e;pointer-events:none;z-index:-1;clip-path:polygon(4% 0,96% 0,97% 3%,100% 5%,100% 95%,97% 97%,96% 100%,4% 100%,3% 97%,0 95%,0 5%,3% 3%)}
+main:after{content:"";position:absolute;inset:38px 30px;border:1px solid #d5bd87;pointer-events:none;z-index:-1}
+.names{font-family:"Great Vibes","Italianno",cursive;font-size:clamp(76px,13vw,116px);font-weight:400;line-height:.92;letter-spacing:0;margin:12px 0 0;background:linear-gradient(105deg,#8b641c,#d9bd70 22%,#9a6e1e 43%,#f1dfa0 55%,#a77a25 72%,#e3c77e 88%,#8b641c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 1px 0 #fff}
+.amp{font-family:"Great Vibes",cursive;font-size:66px;margin:0}
+.parents{font-family:"Cormorant Garamond",serif;font-size:22px;color:#171717;line-height:1.35;letter-spacing:0}
+.kicker{font-family:"Cormorant Garamond",serif;font-size:18px;text-transform:none;letter-spacing:.2em;color:#171717}
+.arabic{font-size:38px;color:#a77b27;text-shadow:0 1px #fff}
+.invite{font-family:"Great Vibes",cursive;font-size:39px;line-height:1.2;color:#171717;margin:22px auto 12px;background:none;-webkit-text-fill-color:#171717;text-shadow:none}
+.date,.venue,.time{font-family:"Cormorant Garamond",serif;color:#a77b27;font-weight:600;background:linear-gradient(105deg,#8b641c,#d9bd70 28%,#9a6e1e 50%,#e3c77e 72%,#8b641c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.date{text-transform:uppercase;font-size:40px;letter-spacing:.16em;margin:4px 0}
+.time{font-size:25px;letter-spacing:.18em}
+.venue{font-size:34px;margin:22px 0 0}
+.address{font-family:"Cormorant Garamond",serif;font-size:25px;line-height:1.18;letter-spacing:.02em;color:#a77b27}
+.rule{width:min(72%,430px);height:2px;background:linear-gradient(90deg,transparent,#b18a3e 15%,#d7bd7d 50%,#b18a3e 85%,transparent);margin:24px auto}
+.ornament{font-size:31px;letter-spacing:.2em;color:#b18a3e;margin:12px 0 22px}
+.rsvp-title{font-family:"Cormorant Garamond",serif;font-size:29px;color:#a77b27}
+.rsvp-note,.count-label,.map{color:#171717}
+.map{border-color:#b18a3e}.countdown strong{color:#a77b27}.footer{color:#a77b27}
+.btn{background:linear-gradient(110deg,#8e681f,#c4a65f,#8e681f);border-color:#a7864c}
+#opening{background:radial-gradient(ellipse at center,#fff 0%,#fbfaf8 76%,#f0eeeb 100%)}
+.envelope{background:linear-gradient(145deg,#fff,#f3f1ed);border:1px solid #d9d2c7;box-shadow:0 22px 55px #4c40301c}
+.envelope:before{background:linear-gradient(145deg,transparent 49.5%,#e7e2da 50%,transparent 50.5%),linear-gradient(35deg,transparent 49.5%,#faf9f7 50%,transparent 50.5%)}
+.envelope:after{background:linear-gradient(35deg,transparent 49%,#eeeae4 50%,transparent 51%)}
+.flap{background:linear-gradient(145deg,#fff,#f2f0ec);border-top:1px solid #e5dfd5}
+.letter{background:#fff;border:1px solid #e4dccd}.letter .mini{color:#171717}
+.letter .monogram{font-family:"Great Vibes",cursive;font-size:56px;background:linear-gradient(110deg,#92702f,#e2cc91,#a47e3a,#f1e2b8,#92702f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.seal{display:none!important}
+#opening.opening-now .seal{display:none!important}
+@media(max-width:600px){main{padding:45px 24px 52px}main:before{inset:25px 17px}main:after{inset:31px 23px}.names{font-size:clamp(68px,18vw,94px)}.date{font-size:clamp(27px,7vw,36px);letter-spacing:.1em}.address{font-size:21px}.invite{font-size:34px}.ornament{font-size:25px}}
+
 </style>
 </head>
 <body>
@@ -128,7 +165,7 @@ body:after{opacity:.08;background-image:radial-gradient(#b99a68 .55px,transparen
   <div class="opening-glow"></div>
   <div class="envelope-wrap">
     <div class="letter"><div class="mini">THE WEDDING OF</div><div class="monogram">Z &amp; T</div><div class="mini">19 · 03 · 2027</div></div>
-    <div class="envelope"></div><div class="flap"></div><div class="seal">Z<span style="font-size:17px">&amp;</span>T</div>
+    <div class="envelope"></div><div class="flap"></div>
     <div class="opening-copy"><button id="openButton" type="button">Open your invitation</button><div class="hint">A day to remember · 19 March 2027</div></div>
   </div>
 </div>
@@ -145,7 +182,7 @@ body:after{opacity:.08;background-image:radial-gradient(#b99a68 .55px,transparen
   <div class="rule"></div>
   <div class="kicker">Friday</div>
   <div class="date">19 March 2027</div>
-  <div class="time">17:00 – 18:00</div>
+  <div class="time">17:30 for 18:00</div>
   <div class="venue">Tuscany Gardens</div>
   <div class="address">2 Jane Avenue<br>Rylands, Cape Town</div>
   <a class="map" href="https://www.google.com/maps/search/?api=1&query=Tuscany+Gardens%2C+2+Jane+Avenue%2C+Rylands%2C+Cape+Town" target="_blank" rel="noopener">View venue on map ↗</a>
