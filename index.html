@@ -214,6 +214,46 @@ main:after{inset:36px 30px!important;border:1px solid #eadfc8!important}
  .ornament{font-size:19px!important}
 }
 
+
+/* High-contrast antique gold lettering and single-line invitation phrase */
+:root{--ink:#76521a;--gold:#8b641e;--muted:#76521a;--line:#b18a45}
+body{color:#76521a!important}
+.kicker,.parents,.time,.address,.rsvp-note,.count-label,.opening-copy,.opening-copy .hint,
+.letter .mini,.map,.footer{color:#76521a!important}
+.arabic{color:#805b1d!important}
+.names,.date,.venue,.rsvp-title,.invite,.amp,.letter .monogram{
+ color:#805817!important;
+ background:none!important;
+ -webkit-background-clip:initial!important;
+ background-clip:initial!important;
+ -webkit-text-fill-color:#805817!important;
+ text-shadow:none!important;
+}
+.names{font-family:"Great Vibes","Italianno",cursive!important;font-weight:400!important}
+.date,.venue,.time{color:#805817!important;-webkit-text-fill-color:#805817!important}
+.parents{font-weight:500!important}
+.invite{
+ font-family:"Cormorant Garamond",serif!important;
+ font-size:clamp(14px,2vw,18px)!important;
+ font-weight:600!important;
+ line-height:1.2!important;
+ letter-spacing:.035em!important;
+ white-space:nowrap!important;
+ max-width:none!important;
+ width:100%!important;
+ margin:18px auto 14px!important;
+}
+.rsvp-title{font-weight:600!important}
+.countdown strong{color:#805817!important}
+.map{border-color:#b18a45!important}
+.rule{background:#b18a45!important}
+.ornament{color:#9a742f!important}
+.btn{background:#805817!important;border-color:#805817!important;color:#fff!important}
+.btn:hover{background:#fff!important;color:#805817!important}
+@media(max-width:480px){
+ .invite{font-size:clamp(11px,3.25vw,15px)!important;letter-spacing:0!important;white-space:nowrap!important}
+}
+
 </style>
 </head>
 <body>
@@ -234,7 +274,7 @@ main:after{inset:36px 30px!important;border:1px solid #eadfc8!important}
   <div class="amp reveal">&amp;</div>
   <h2 class="names reveal">Tasneem</h2>
   <div class="parents reveal">Daughter of AbdelJellil and<br>marhooma Kmerakhter (Bibi) née Edros ouldammar</div>
-  <p class="invite reveal">cordially invite you to celebrate<br>their wedding</p>
+  <p class="invite reveal">Cordially invite you to their wedding</p>
   <div class="rule"></div>
   <div class="kicker">Friday</div>
   <div class="date">19 March 2027</div>
