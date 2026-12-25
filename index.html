@@ -20,7 +20,7 @@
 <title>Zaheer & Tasneem | Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Noto+Naskh+Arabic:wght@400;500&family=Italianno&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Noto+Naskh+Arabic:wght@400;500&family=Italianno&family=Montserrat:wght@300;400;500;600&family=Amiri:wght@400;700&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f8f4ec;--ink:#39352f;--gold:#ad9160;--muted:#756d60;--line:#d8c8aa}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -381,6 +381,74 @@ body{
   background-image:
     repeating-linear-gradient(0deg,rgba(151,125,83,.025) 0px,rgba(151,125,83,.025) 1px,transparent 1px,transparent 4px),
     linear-gradient(145deg,#fffefa,#f9f6ee)!important;
+}
+
+
+/* Calligraphic Arabic, solid-gold monogram, and refined script names */
+.arabic{
+  font-family:"Amiri",serif!important;
+  font-size:clamp(28px,4.5vw,36px)!important;
+  font-weight:400!important;
+  line-height:1.9!important;
+  color:#9a762f!important;
+  letter-spacing:0!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.9)!important;
+}
+.letter .monogram{
+  /* Retain the existing monogram typeface; use a single solid antique gold */
+  font-family:"Cormorant Garamond",serif!important;
+  font-size:48px!important;
+  font-weight:600!important;
+  letter-spacing:.075em!important;
+  color:#a77b27!important;
+  background:none!important;
+  -webkit-background-clip:initial!important;
+  background-clip:initial!important;
+  -webkit-text-fill-color:#a77b27!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.9)!important;
+}
+.names{
+  font-family:"Pinyon Script","Great Vibes",cursive!important;
+  font-size:clamp(90px,14vw,126px)!important;
+  font-weight:400!important;
+  line-height:1.08!important;
+  letter-spacing:0!important;
+  color:#a77b27!important;
+  background:none!important;
+  -webkit-background-clip:initial!important;
+  background-clip:initial!important;
+  -webkit-text-fill-color:#a77b27!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.95),0 1px 2px rgba(105,75,24,.16)!important;
+  filter:none!important;
+}
+@media(max-width:600px){
+  .arabic{font-size:29px!important}
+  .names{font-size:clamp(78px,19vw,102px)!important}
+}
+/* More apparent, still delicate handmade-paper grain and natural fibres */
+body{
+  background-color:#f8f5ed!important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.62' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.23'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(12deg,rgba(139,111,65,.045) 0px,rgba(139,111,65,.045) 1px,transparent 1px,transparent 7px),
+    repeating-linear-gradient(93deg,rgba(255,255,255,.55) 0px,rgba(255,255,255,.55) 1px,transparent 1px,transparent 9px),
+    radial-gradient(ellipse at 50% 35%,#fffefa 0%,#f7f3e9 100%)!important;
+  background-size:300px 300px,auto,auto,cover!important;
+  background-attachment:fixed!important;
+}
+#opening{
+  background-color:#f8f5ed!important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.62' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.2'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at center,#fffefa 0%,#f5f0e5 100%)!important;
+  background-size:300px 300px,cover!important;
+}
+.letter{
+  background-color:#fffdf7!important;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(151,125,83,.045) 0px,rgba(151,125,83,.045) 1px,transparent 1px,transparent 5px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.5) 0px,rgba(255,255,255,.5) 1px,transparent 1px,transparent 8px),
+    linear-gradient(145deg,#fffefa,#f7f2e7)!important;
 }
 
 </style>
